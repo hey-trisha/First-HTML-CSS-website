@@ -22,6 +22,6 @@ This was my first practice project created by following a website reference prov
 This project helped me understand the basics of HTML structure, CSS styling, and webpage layout.
 
 ## Deployment
-<a href="https://dev-by-trisha.github.io/First-HTML-CSS-website/">Click Here!</a>
+<a href="https://trrisha68.github.io/First-HTML-CSS-website/">Click Here!</a>
 
 
